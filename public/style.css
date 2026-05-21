@@ -30,7 +30,12 @@ html {
 body {
     margin: 0;
     padding: 20px 16px 40px;
-    background: linear-gradient(180deg, rgba(255, 123, 63, 0.95) 0%, rgba(255, 177, 75, 0.85) 45%, rgba(255, 208, 111, 0.9) 100%);
+    background: linear-gradient(
+        180deg,
+        rgba(255, 123, 63, 0.95) 0%,
+        rgba(255, 177, 75, 0.85) 45%,
+        rgba(255, 208, 111, 0.9) 100%
+    );
     min-height: 100vh;
 }
 
